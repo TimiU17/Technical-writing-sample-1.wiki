@@ -6,3 +6,4 @@ Welcome to the Technical-writing-sample-1 wiki!
 ---|---|---
 
 ![tree](https://github.com/TimiU17/Technical-writing-sample-1/blob/main/IMG_20211010_161357__01.jpg)
+[voiceofajourney7@gmail.com](mailto:voiceofajourney7@gmail.com)
