@@ -1,3 +1,7 @@
+# Table of content
+1. [Title 1](#-Main-title)
+2. [Title 2](##-Subtitle)
+
 Welcome to the Technical-writing-sample-1 wiki!
 # Main title
 ## Subtitle
